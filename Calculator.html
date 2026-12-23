@@ -133,6 +133,12 @@
 			.error {
 				color: rgb(255, 50, 50);
 			}
+
+			@media (max-width: 600px) {
+				.output-header {
+					display: none;
+				}
+			}
 		</style>
 	</head>
 	<body>
@@ -142,7 +148,7 @@
 		</header>
 		<textarea class="input" autofocus></textarea>
 		<div class="output-wrap">
-			<div style="font-weight: bold;">Output:</div><div class="output"></div>
+			<div style="font-weight: bold;" class="output-header">Output:</div><div class="output"></div>
 		</div>
 		<footer>
 			<a href="documentation">Documentation</a>
