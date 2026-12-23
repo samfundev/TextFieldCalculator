@@ -68,6 +68,7 @@ await Bun.build({
 	entrypoints,
 	outdir: OUT,
 	minify: true,
+	allowOverwrite: true,
 	naming: {
 		entry: "[name].[ext]",
 		chunk: "[name]-[hash].[ext]",
