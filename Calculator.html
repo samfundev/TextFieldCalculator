@@ -11,6 +11,7 @@
 		<script src="https://unpkg.com/mathjs@13.0.0/lib/browser/math.js"></script>
 		<script type="module" src="date.js"></script>
 		<script type="module" src="locked.js"></script>
+		<script type="module" src="embed.js"></script>
 		<script>
 			function getType(o) {
 				return Object.prototype.toString.call(o).match(/^\[object\s(.*)\]$/)[1].toLowerCase();
@@ -121,7 +122,7 @@
 				box-sizing: border-box;
 				height: 30vh;
 				resize: vertical;
-				margin-bottom: .5em;
+				margin-bottom: .5rem;
 				font-size: inherit;
 			}
 

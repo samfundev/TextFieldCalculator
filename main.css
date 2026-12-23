@@ -11,6 +11,12 @@ header {
 	margin-bottom: 0.25em;
 }
 
+.embed {
+	header, footer {
+		display: none;
+	}
+}
+
 footer {
 	margin-top: auto;
 	text-align: center;
